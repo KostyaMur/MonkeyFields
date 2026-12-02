@@ -9,7 +9,9 @@
 **Особенности MonkeyFields:**
 
 - Любые файлы на одной доске.
-![Uploading 14-file-formats.gif…]()
+- <img width="660" height="360" alt="14-file-formats" src="https://github.com/user-attachments/assets/b19d47f9-6cf7-403f-8bcc-0763b4fe361d" />
+
+
 
 - Свободная организация пространства. Объединяйте их рамками, создавайте таблицы, схемы и визуальные связи.
 
