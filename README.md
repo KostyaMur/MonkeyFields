@@ -15,29 +15,23 @@
 
 **Особенности MonkeyFields:**
 
-<br>
-
 - Локальная работа. Программа не требует регистрации и облачного хранения. Ваши проекты остаются на вашем компьютере.
-
 
 - Любые файлы на одной доске.
   <p align="left">
     <img width="330" height="180" alt="14-file-formats" src="https://github.com/user-attachments/assets/b19d47f9-6cf7-403f-8bcc-0763b4fe361d" />
   </p>
 
-
 - Портативные проекты. Храните копии исходных файлов внутри папки проекта. Если сохранить проект в локальную папку файлообменника - можно наладить синхронизацию с между разными компьютерами.
   <p align="left">
     <img width="330" height="180" alt="download" src="https://github.com/user-attachments/assets/4bd2c69b-9e3e-4cd4-b439-715bbcb9f9f1" />
   </p>
-
 
 - Свободная организация пространства. Объединяйте их рамками, создавайте таблицы, схемы и визуальные связи.
   <p align="left">
     <img width="330" height="180" alt="05-table" src="https://github.com/user-attachments/assets/2da31df8-7e2a-410b-9b40-92d13fc879d4" />
     <img width="330" height="180" alt="01-frame" src="https://github.com/user-attachments/assets/b6f82746-5091-4b5a-a47b-0464cdf7499a" />
   </p>
-
 
 - Референсное окно. Отображайте доску поверх других программ в компактном режиме, чтобы нужные материалы всегда оставались перед глазами.
 <img width="330" height="180" alt="10-reference-window" src="https://github.com/user-attachments/assets/bdb7234e-0e50-4c35-9e45-3595bc467fb4" />
