@@ -54,6 +54,11 @@
     <img width="264" height="144" alt="docx-page-annotations-draw-mode" src="https://github.com/user-attachments/assets/891c7b39-d985-4778-881a-083f4336a523" />
   </p>
 
+- `界面自定义`。支持浅色和深色主题切换，界面提供俄语、英语和简体中文三种语言。
+  <p align="left">
+    <img width="264" height="144" alt="09-settings" src="https://github.com/user-attachments/assets/5481f197-ae8a-41e5-869a-d74b43cbae73" />
+  </p>
+
 - 更多功能请参阅应用程序中的 `使用指南` 窗口。
 
 ## 下载 MonkeyFields
