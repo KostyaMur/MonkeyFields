@@ -48,9 +48,10 @@ A free, portable Windows application for organizing files of any format on a sin
     <img width="264" height="144" alt="08-search" src="https://github.com/user-attachments/assets/2f62d64c-43ad-4aac-9aec-3ef09bc50a44" />
   </p>
 
-- `Preview` document pages.
+- Document `preview` and `page annotations`.
   <p align="left">
     <img width="264" height="144" alt="docx-page-navigation" src="https://github.com/user-attachments/assets/798eca81-8bb7-4ab2-9b7a-b55edcb3a33f" />
+    <img width="264" height="144" alt="docx-page-annotations-draw-mode" src="https://github.com/user-attachments/assets/891c7b39-d985-4778-881a-083f4336a523" />
   </p>
 
 - For a more complete list of features, see the `Getting Started` window in the application.
