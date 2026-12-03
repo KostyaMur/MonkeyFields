@@ -54,7 +54,7 @@
     <img width="264" height="144" alt="docx-page-annotations-draw-mode" src="https://github.com/user-attachments/assets/891c7b39-d985-4778-881a-083f4336a523" />
   </p>
 
-- 更多功能请参阅应用程序中的`快速入门`窗口。
+- 更多功能请参阅应用程序中的 `使用指南` 窗口。
 
 ## 下载 MonkeyFields
 
