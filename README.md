@@ -1,8 +1,5 @@
 [Русский](README.md) | [English](README.en.md) | [简体中文](README.zh-CN.md)
 
-*Доступны русский, английский и упрощённый китайский языки интерфейса.*
-
-
 <h1 align="center">MonkeyFields</h1>
 
 <p align="center">
