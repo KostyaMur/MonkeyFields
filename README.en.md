@@ -54,6 +54,11 @@ A free, portable Windows application for organizing files of any format on a sin
     <img width="264" height="144" alt="docx-page-annotations-draw-mode" src="https://github.com/user-attachments/assets/891c7b39-d985-4778-881a-083f4336a523" />
   </p>
 
+- `Interface customization`. Switch between light and dark themes. The interface is available in Russian, English, and Simplified Chinese.
+  <p align="left">
+    <img width="264" height="144" alt="09-settings" src="https://github.com/user-attachments/assets/5481f197-ae8a-41e5-869a-d74b43cbae73" />
+  </p>
+
 - For a more complete list of features, see the `Getting Started` window in the application.
 
 ## Download MonkeyFields
