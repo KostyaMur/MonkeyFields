@@ -15,11 +15,11 @@
 
 
 - Любые файлы на одной доске.
-<img width="330" height="180" alt="14-file-formats" src="https://github.com/user-attachments/assets/b19d47f9-6cf7-403f-8bcc-0763b4fe361d" />
+   <img width="330" height="180" alt="14-file-formats" src="https://github.com/user-attachments/assets/b19d47f9-6cf7-403f-8bcc-0763b4fe361d" />
 
 
 - Портативные проекты. Храните копии исходных файлов внутри папки проекта. Если сохранить проект в локальную папку файлообменника - можно наладить синхронизацию с между разными компьютерами.
-<img width="330" height="180" alt="download" src="https://github.com/user-attachments/assets/4bd2c69b-9e3e-4cd4-b439-715bbcb9f9f1" />
+   <img width="330" height="180" alt="download" src="https://github.com/user-attachments/assets/4bd2c69b-9e3e-4cd4-b439-715bbcb9f9f1" />
 
 
 - Свободная организация пространства. Объединяйте их рамками, создавайте таблицы, схемы и визуальные связи.
