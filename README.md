@@ -1,5 +1,6 @@
 #MonkeyFields
 [Русский](README.md) | [English](README.en.md) | [简体中文](README.zh-CN.md)
+*Доступны русский, английский и упрощённый китайский языки интерфейса.*
 
 <br>
 
@@ -8,15 +9,10 @@
 
 <br>
 
-  <p align="left">
-    <img width="1179" height="765" alt="Scr_01" src="https://github.com/user-attachments/assets/2f04b40c-87bb-4b82-9989-b082cb704ee8" />
-  </p>
+<img width="1179" height="765" alt="Scr_01" src="https://github.com/user-attachments/assets/2f04b40c-87bb-4b82-9989-b082cb704ee8" />
 
 <br>
 
-*Доступны русский, английский и упрощённый китайский языки интерфейса.*
-
-<br>
 ---
 
 **Особенности MonkeyFields:**
