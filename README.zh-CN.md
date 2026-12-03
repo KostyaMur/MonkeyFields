@@ -7,7 +7,7 @@
   无需在众多文件夹和窗口之间来回切换，在一个工作空间中即可纵览整个项目。
 </p>
 
-<img width="1128" height="572" alt="Scr_02" src="https://github.com/user-attachments/assets/18e230ef-c0b2-4f09-aac0-ff5b867875b6" />
+<img width="1128" height="572" alt="Scr_03" src="https://github.com/user-attachments/assets/67d99ba3-f63e-442a-b1a5-26258ac05f4a" />
 
 ## MonkeyFields 功能特点
 
