@@ -21,8 +21,6 @@
 
 ### Особенности MonkeyFields:
 
-<br>
-
 - Локальная работа. Программа не требует регистрации и облачного хранения. Ваши проекты остаются на вашем компьютере.
 
 <br>
@@ -76,7 +74,7 @@
 
 - Предпросмотр страниц документов.
   <p align="left">
-    <img width="660" height="360" alt="docx-page-navigation" src="https://github.com/user-attachments/assets/798eca81-8bb7-4ab2-9b7a-b55edcb3a33f" />
+    <img width="330" height="180" alt="docx-page-navigation" src="https://github.com/user-attachments/assets/798eca81-8bb7-4ab2-9b7a-b55edcb3a33f" />
   </p>
 
 <br>  
@@ -86,6 +84,9 @@
 ---
 
 ### Скачать MonkeyFields
+
+<br>
+
 Распространяется бесплатно и не требует установки.
 
 <br>
