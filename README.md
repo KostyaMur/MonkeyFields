@@ -54,6 +54,12 @@
     <img width="264" height="144" alt="docx-page-annotations-draw-mode" src="https://github.com/user-attachments/assets/891c7b39-d985-4778-881a-083f4336a523" />
   </p>
 
+- `Настройка интерфейса`. Переключайтесь между светлой и тёмной темами оформления. Доступны русский, английский и упрощённый китайский языки интерфейса.
+  <p align="left">
+    <img width="264" height="144" alt="09-settings" src="https://github.com/user-attachments/assets/5481f197-ae8a-41e5-869a-d74b43cbae73" />
+  </p>
+
+
 - Более полный список функций вы можете посмотреть в окне программы `Инструкции`
 
 ## Скачать MonkeyFields
