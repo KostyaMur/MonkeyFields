@@ -13,13 +13,14 @@
 <img width="1179" height="765" alt="Scr_01" src="https://github.com/user-attachments/assets/2f04b40c-87bb-4b82-9989-b082cb704ee8" />
 
 <br>
-<br>
 
 ---
 
 <br>
 
 ### Особенности MonkeyFields:
+
+<br>
 
 - Локальная работа. Программа не требует регистрации и облачного хранения. Ваши проекты остаются на вашем компьютере.
 
