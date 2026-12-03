@@ -8,10 +8,13 @@
 <img width="881" height="592" alt="SNAG-0146" src="https://github.com/user-attachments/assets/f2c89a96-4ddd-4745-9e8a-f02e383029a3" />
 *Доступны русский, английский и упрощённый китайский языки интерфейса.*
 
+
 **Особенности MonkeyFields:**
 
 
+
 - Локальная работа. Программа не требует регистрации и облачного хранения. Ваши проекты остаются на вашем компьютере.
+
 
 
 - Любые файлы на одной доске.
@@ -21,14 +24,16 @@
 
 
 - Портативные проекты. Храните копии исходных файлов внутри папки проекта. Если сохранить проект в локальную папку файлообменника - можно наладить синхронизацию с между разными компьютерами.
-   <img width="330" height="180" alt="download" src="https://github.com/user-attachments/assets/4bd2c69b-9e3e-4cd4-b439-715bbcb9f9f1" />
+  <p align="left">
+    <img width="330" height="180" alt="download" src="https://github.com/user-attachments/assets/4bd2c69b-9e3e-4cd4-b439-715bbcb9f9f1" />
+  </p>
 
 
 - Свободная организация пространства. Объединяйте их рамками, создавайте таблицы, схемы и визуальные связи.
-<p align="left">
-  <img width="330" height="180" alt="05-table" src="https://github.com/user-attachments/assets/2da31df8-7e2a-410b-9b40-92d13fc879d4" />
-  <img width="330" height="180" alt="01-frame" src="https://github.com/user-attachments/assets/b6f82746-5091-4b5a-a47b-0464cdf7499a" />
-</p>
+  <p align="left">
+    <img width="330" height="180" alt="05-table" src="https://github.com/user-attachments/assets/2da31df8-7e2a-410b-9b40-92d13fc879d4" />
+    <img width="330" height="180" alt="01-frame" src="https://github.com/user-attachments/assets/b6f82746-5091-4b5a-a47b-0464cdf7499a" />
+  </p>
 
 
 - Референсное окно. Отображайте доску поверх других программ в компактном режиме, чтобы нужные материалы всегда оставались перед глазами.
