@@ -7,7 +7,7 @@
   Вместо множества папок и открытых окон — единое пространство, в котором можно увидеть весь проект целиком.
 </p>
 
-<img width="1128" height="572" alt="Scr_02" src="https://github.com/user-attachments/assets/18e230ef-c0b2-4f09-aac0-ff5b867875b6" />
+<img width="1128" height="572" alt="Scr_03" src="https://github.com/user-attachments/assets/67d99ba3-f63e-442a-b1a5-26258ac05f4a" />
 
 ## Особенности MonkeyFields:
 
