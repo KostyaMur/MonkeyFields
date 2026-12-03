@@ -48,9 +48,10 @@
     <img width="264" height="144" alt="08-search" src="https://github.com/user-attachments/assets/2f62d64c-43ad-4aac-9aec-3ef09bc50a44" />
   </p>
 
-- `预览`文档页面。
+- 文档`预览`与`页面批注`。
   <p align="left">
     <img width="264" height="144" alt="docx-page-navigation" src="https://github.com/user-attachments/assets/798eca81-8bb7-4ab2-9b7a-b55edcb3a33f" />
+    <img width="264" height="144" alt="docx-page-annotations-draw-mode" src="https://github.com/user-attachments/assets/891c7b39-d985-4778-881a-083f4336a523" />
   </p>
 
 - 更多功能请参阅应用程序中的`快速入门`窗口。
