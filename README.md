@@ -69,8 +69,6 @@
 Версия 0.9.0 Beta
 
 **[Скачать MonkeyFields для Windows](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
-**Скачать программу для Windows**
-
 
 **Установка:** Распакуйте ZIP-архив и запустите MonkeyFields.exe.
 
