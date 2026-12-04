@@ -67,7 +67,7 @@
 
 版本：0.9.0 Beta
 
-**下载 Windows 版**
+**[下载 Windows 版 MonkeyFields](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
 
 **使用方法：** 解压 ZIP 压缩包，然后运行 MonkeyFields.exe。
 
