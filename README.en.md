@@ -67,7 +67,7 @@ Free to download and use. No installation required.
 
 Version 0.9.0 Beta
 
-**Download for Windows**
+**[Download MonkeyFields for Windows](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
 
 **Getting started:** Extract the ZIP archive and run MonkeyFields.exe.
 
